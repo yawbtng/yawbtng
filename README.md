@@ -1,36 +1,20 @@
-<h1 align="center">Hi, I'm Yaw Boateng 👋</h1>
-<p align="center">Full-stack product engineer building AI agents that actually ship.</p>
+<h1 align="center">Yaw Boateng</h1>
+<p align="center">Founding engineer at Infragrid (a16z Speedrun SR007) — building AI-native browser agents.</p>
 
 ---
 
-- 🧭 **Currently building** [Compass](https://compass.infosavvyai.com) — an AI academic advising agent
-- 🤖 **Going deep on** agent harnesses + full-stack product engineering
-- 🤝 **Open to** collaborating on AI-native products
-- 📫 **Reach me** yboateng@smu.edu
-- ⚡ **Fun fact** I used to be left-handed.
+**Now** — Forward deployed engineering at Infragrid: orchestration for concurrent cloud-browser agents across enterprise software.
 
-## 🚀 Things I've built
+**Before** — 2x SWE intern at Meta (data center capacity infrastructure; Instagram monetization). Founded Compass, an AI academic advising platform (300+ users, $15K+ raised). Notable Capital NextGen AI Fellow.
 
-**[Compass](https://compass.infosavvyai.com)** — AI academic advising platform.
+**Open source** — merged PRs in [browserbase/stagehand](https://github.com/browserbase/stagehand/pulls?q=is%3Apr+is%3Amerged+author%3Ayawbtng) (computer-use agent input handling, multimodal screenshots, LLM cache).
 
-↳ *Raised $15K+ across 12+ pitch competitions, 300+ users, and university partnerships.*
+**Selected work**
 
-**[F.R.I.D.A.Y](https://github.com/yawbtng/Frontiers-Hack)** — privacy-first desktop meeting agent with local transcription and human-in-the-loop actions on your Google Workspace.
+- **[F.R.I.D.A.Y](https://github.com/yawbtng/F.R.I.D.A.Y)** — speak one task, ~20 cloud browsers execute it in parallel, verified report out (Browserbase + Stagehand + realtime voice)
+- **[browserbase-navigator](https://github.com/yawbtng/browserbase-navigator)** — cited answer engine over the whole Browserbase surface; eval-driven model selection, 3x faster turns than a naive agent loop
+- **[Lynk](https://github.com/yawbtng/Meta-U-Capstone)** — AI networking CRM with vector-search recommendations (React + Supabase); deployed
+- **[x-ratio-agent](https://github.com/yawbtng/x-ratio-agent)** — autonomous X unfollow agent on Browserbase Functions, serverless daily schedule
+- **[Converge](https://github.com/yawbtng/converge)** — real-time conversation → structured contact profiles (LiveKit, face embeddings, MongoDB vector search); NexHacks @ CMU
 
-↳ *Built at the Google DeepMind × Breakthrough Ventures Frontiers Hackathon.*
-
-**[Lynk](https://github.com/yawbtng/Meta-U-Capstone)** — an intentional networking platform for busy professionals. *([live demo](https://lynk-gray.vercel.app/))*
-
-↳ *Built as my Meta University capstone.*
-
-**[Customer Churn Prediction](https://github.com/yawbtng/Customer-Churn-Prediction-with-ML)** — end-to-end ML pipeline on 10K bank customers. *([live demo](https://customer-churn-prediction-yawbtng.streamlit.app/))*
-
-↳ *My first full ML pipeline, from raw data to deployed inference.*
-
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yaw-osei-boateng) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/yawtng_) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yawbtng_) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yboateng@smu.edu)
-
----
-
-![](https://github-readme-stats.vercel.app/api?username=yawbtng&theme=github_dark_dimmed&hide_border=true&count_private=true&show_icons=true)
+📫 yboateng@smu.edu · [LinkedIn](https://linkedin.com/in/yaw-osei-boateng) · [X](https://x.com/yawtng_)
